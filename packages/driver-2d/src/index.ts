@@ -114,3 +114,5 @@ export const driver2d: CHMDriver = {
     return found ? new Uint8Array(found.data) : null;
   },
 };
+
+export { driverWebp } from './webp.ts';

@@ -161,3 +161,5 @@ export const driver3d: CHMDriver = {
     return fromBase64Url(extras.chm_proof);
   },
 };
+
+export { driverObj } from './obj.ts';
