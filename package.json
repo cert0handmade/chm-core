@@ -1,0 +1,15 @@
+{
+  "name": "chm-core-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CHM Core Kernel & Multi-Format Drivers for the cert0handmade local-first provenance ecosystem",
+  "license": "MIT",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "test": "node --experimental-strip-types --test packages/*/test/*.test.ts",
+    "typecheck": "pnpm -r exec tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}

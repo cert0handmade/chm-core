@@ -1,0 +1,12 @@
+{
+  "name": "@chm/driver-text",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@chm/core": "workspace:*"
+  }
+}

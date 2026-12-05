@@ -1,0 +1,12 @@
+{
+  "name": "@chm/driver-2d",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@chm/core": "workspace:*"
+  }
+}
