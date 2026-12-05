@@ -116,3 +116,4 @@ export const driver2d: CHMDriver = {
 };
 
 export { driverWebp } from './webp.ts';
+export { extractPsdProcessEvidence } from './psd.ts';

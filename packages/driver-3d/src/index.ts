@@ -163,3 +163,4 @@ export const driver3d: CHMDriver = {
 };
 
 export { driverObj } from './obj.ts';
+export { extractBlendProcessEvidence } from './blend.ts';

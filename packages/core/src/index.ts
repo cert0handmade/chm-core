@@ -5,4 +5,5 @@ export * from './router.ts';
 export * from './upe.ts';
 export * from './keyring.ts';
 export * from './nostr.ts';
+export * from './stream.ts';
 
