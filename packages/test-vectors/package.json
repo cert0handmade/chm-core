@@ -1,0 +1,11 @@
+{
+  "name": "@chm/test-vectors",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Frozen golden test vectors for CHM Core deterministic CBOR, PNG, and text provenance compatibility",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
